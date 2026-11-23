@@ -2405,10 +2405,20 @@ export const menuLang:MenuLangType={
     "Contact":{
         menuItemTakeout:"Կոնտակտներ",
         textTakeout:(<>
-            <p>Էլ․ փոստ: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
         textDeals:(<>
-            <p>Էլ․ փոստ: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
       },
     "SideA":{
@@ -2464,10 +2474,20 @@ export const menuLang:MenuLangType={
     "Contact":{
         menuItemTakeout:"Contact us",
         textTakeout:(<>
-            <p>Email: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
         textDeals:(<>
-            <p>Email: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
       },
     "SideA":{
@@ -2522,10 +2542,20 @@ export const menuLang:MenuLangType={
     "Contact":{
         menuItemTakeout:"Контакты",
         textTakeout:(<>
-            <p>Почта: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
         textDeals:(<>
-            <p>Почта: <a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>APPSOSA, LLC</p>
+            <p><a href="mailto:appsosa.am@gmail.com" className="opacity-30 hover:opacity-100 transition-opacity duration-300">appsosa.am@gmail.com</a></p>
+            <p>apt. 61, 1 Komitas Ave.</p>
+            <p>Yerevan 0033</p>
+            <p>Armenia</p>
+            <p><a href="tel:+37491368999" className="opacity-30 hover:opacity-100 transition-opacity duration-300">+374 91 368999</a></p>
           </>),
       },
     "SideA":{
