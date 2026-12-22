@@ -15,7 +15,7 @@ import { ScrollArea, ScrollBar } from "@/components/ui/scroll-area"
 import DrawerLeft from "@/components/Drawer";
 export type langType="arm"|"eng"|"ru"
 export type menuType="WhanWeDo"|"WhatWeAre"|"WhatWeWant"|"WhatYouGet"|"OneQuestion"|"SurpriseBag"|"Contact"
-  |"SideA"|"SideB"
+  |"SideA"|"SideB"|"policy"
 export type TranslationSection = {
   menuItemTakeout: string
   menuItemDeals?: string
@@ -2365,6 +2365,861 @@ const MerchantTermsRU = (
   </ScrollArea>
 )
 
+const policyRU=(
+<ScrollArea className="h-[55dvh] rounded-md border p-4 font-normal">
+  <h3 className="font-bold">Политика конфиденциальности Appsosa</h3>
+
+  <p className="mb-4 text-sm text-muted-foreground">
+    Дата последнего обновления: 23 октября 2026 года
+  </p>
+
+  <p className="mb-3">
+    Настоящая Политика конфиденциальности описывает, какие данные могут
+    обрабатываться сервисом Appsosa, для каких целей они используются,
+    каким образом защищаются и как пользователь может запросить их удаление.
+  </p>
+
+  <p className="mb-4">
+    Используя Appsosa, пользователь подтверждает, что ознакомился с настоящей
+    Политикой конфиденциальности.
+  </p>
+
+  <h3 className="font-bold">
+    1. Какие данные мы можем обрабатывать
+  </h3>
+
+  <p>
+    В зависимости от используемых функций Appsosa может обрабатывать следующие
+    категории данных.
+  </p>
+
+  <h4 className="font-bold">Данные аккаунта</h4>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Имя пользователя;</li>
+    <li>Email;</li>
+    <li>Данные, необходимые для авторизации;</li>
+    <li>Выбранный язык;</li>
+    <li>Сведения о типе аккаунта.</li>
+  </ul>
+
+  <h4 className="font-bold">Контактные данные и доставка</h4>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Номер телефона;</li>
+    <li>Адрес доставки;</li>
+    <li>Номер дома;</li>
+    <li>Этаж;</li>
+    <li>Дополнительная информация для доставки;</li>
+    <li>Координаты выбранного места доставки.</li>
+  </ul>
+
+  <p>Эти данные используются для оформления и выполнения заказов.</p>
+
+  <h4 className="font-bold">Геолокация</h4>
+
+  <p>
+    При предоставлении пользователем соответствующего разрешения Appsosa может
+    использовать местоположение устройства для отображения ближайших магазинов,
+    предложений, карты и уведомлений, зависящих от расстояния.
+  </p>
+
+  <h4 className="font-bold">Изображения</h4>
+
+  <p>Пользователь может загрузить фотографию профиля.</p>
+
+  <p>
+    Продавцы также могут загружать изображения организации, товаров и документы,
+    необходимые для регистрации продавца.
+  </p>
+
+  <h4 className="font-bold">Заказы и покупки</h4>
+
+  <p>
+    Appsosa обрабатывает информацию, необходимую для создания и выполнения
+    заказа, включая:
+  </p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Заказанные товары;</li>
+    <li>Количество;</li>
+    <li>Стоимость;</li>
+    <li>Магазин;</li>
+    <li>Дату и статус заказа;</li>
+    <li>Способ получения или доставки;</li>
+    <li>Информацию, необходимую продавцу для выполнения активного заказа.</li>
+  </ul>
+
+  <p>
+    После завершения заказа часть информации может храниться в обезличенном
+    виде для истории операций и статистики.
+  </p>
+
+  <h4 className="font-bold">Отзывы</h4>
+
+  <p>Пользователь может оставлять оценки и текстовые комментарии.</p>
+
+  <p>
+    При удалении аккаунта текстовые комментарии могут быть удалены, при этом
+    числовые оценки могут сохраняться в обезличенном виде для расчёта рейтинга
+    организации.
+  </p>
+
+  <h4 className="font-bold">Данные продавцов</h4>
+
+  <p>При регистрации продавца Appsosa может обрабатывать:</p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Сведения об организации;</li>
+    <li>Адрес и контактную информацию;</li>
+    <li>Данные контактного лица;</li>
+    <li>Регистрационные или налоговые сведения;</li>
+    <li>Банковские реквизиты;</li>
+    <li>Документы, предоставленные для проверки продавца;</li>
+    <li>Сведения о принятии агентского или иного договора.</li>
+  </ul>
+
+  <h4 className="font-bold">Уведомления</h4>
+
+  <p>
+    Для отправки push-уведомлений сервис может хранить идентификатор устройства
+    или push-токен.
+  </p>
+
+  <h4 className="font-bold">Технические данные</h4>
+
+  <p>
+    При использовании отдельных функций могут обрабатываться технические данные,
+    такие как:
+  </p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>IP-адрес;</li>
+    <li>User-Agent;</li>
+    <li>Сведения о версии принятого юридического документа;</li>
+    <li>Дата и способ принятия документа.</li>
+  </ul>
+
+  <p>
+    После удаления аккаунта технические идентификаторы, не требующие дальнейшего
+    хранения, удаляются или обезличиваются.
+  </p>
+
+  <h3 className="font-bold">
+    2. Для чего используются данные
+  </h3>
+
+  <p>Appsosa использует данные для:</p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Создания и управления аккаунтом;</li>
+    <li>Авторизации пользователя;</li>
+    <li>Оформления и выполнения заказов;</li>
+    <li>Передачи продавцу информации, необходимой для выполнения текущего заказа;</li>
+    <li>Работы карты и поиска ближайших предложений;</li>
+    <li>Предоставления персональных уведомлений;</li>
+    <li>Работы избранного;</li>
+    <li>Отображения истории покупок;</li>
+    <li>Расчёта рейтингов;</li>
+    <li>Регистрации и проверки продавцов;</li>
+    <li>Поддержки пользователей;</li>
+    <li>Обеспечения безопасности сервиса;</li>
+    <li>Предотвращения злоупотреблений и мошенничества;</li>
+    <li>Выполнения юридических и договорных обязательств.</li>
+  </ul>
+
+  <h3 className="font-bold">3. Передача данных</h3>
+
+  <p>
+    Appsosa может передавать данные поставщикам технических услуг только в
+    объёме, необходимом для работы сервиса.
+  </p>
+
+  <p>Например, сторонние сервисы могут использоваться для:</p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Доставки push-уведомлений;</li>
+    <li>Входа через стороннего поставщика авторизации;</li>
+    <li>Размещения серверной инфраструктуры и файлов;</li>
+    <li>Обеспечения работы карт и других технических функций.</li>
+  </ul>
+
+  <p>
+    <span className="font-semibold">
+      Appsosa не продаёт персональные данные пользователей.
+    </span>
+  </p>
+
+  <p>
+    Продавцу передаются только данные покупателя, необходимые для выполнения
+    соответствующего активного заказа.
+  </p>
+
+  <h3 className="font-bold">4. Хранение данных</h3>
+
+  <p>
+    Персональные данные хранятся только столько, сколько необходимо для
+    предоставления функций Appsosa и достижения целей, описанных в настоящей
+    Политике.
+  </p>
+
+  <p>
+    После удаления аккаунта персональные данные удаляются или обезличиваются,
+    за исключением информации, которую необходимо сохранить для законных целей,
+    например:
+  </p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Подтверждения выполненных операций;</li>
+    <li>Безопасности и предотвращения мошенничества;</li>
+    <li>Бухгалтерского или иного обязательного учёта;</li>
+    <li>Разрешения споров;</li>
+    <li>Подтверждения принятия юридических документов;</li>
+    <li>Выполнения договорных и иных юридических обязательств.</li>
+  </ul>
+
+  <p>
+    Доступ к таким данным ограничивается в соответствии с их назначением.
+  </p>
+
+  <h3 className="font-bold">5. Удаление аккаунта</h3>
+
+  <p>Удаление аккаунта доступно непосредственно в приложении:</p>
+
+  <p>
+    <span className="font-semibold">Профиль → Удалить аккаунт.</span>
+  </p>
+
+  <p>
+    Пользователь также может инициировать удаление без приложения через страницу:
+  </p>
+
+  <p>
+    <a
+      href="https://appsosa.am/delete-account"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-primary underline"
+    >
+      https://appsosa.am/delete-account
+    </a>
+  </p>
+
+  <p>
+    При наличии незавершённых заказов удаление может быть завершено после
+    выполнения или отмены соответствующих операций.
+  </p>
+
+  <p>
+    После удаления аккаунта восстановление доступа к нему невозможно.
+  </p>
+
+  <h3 className="font-bold">
+    6. Что происходит с завершёнными заказами
+  </h3>
+
+  <p>
+    Appsosa может сохранять техническую и обезличенную историю уже завершённых
+    операций.
+  </p>
+
+  <p>
+    Персональные данные покупателя в таких записях удаляются или заменяются
+    обозначением «Профиль удалён».
+  </p>
+
+  <p>
+    Исторические сведения о товаре и продавце, существовавшие на момент заказа,
+    могут сохраняться для подтверждения содержания совершённой операции.
+  </p>
+
+  <h3 className="font-bold">
+    7. Продавцы и договорные документы
+  </h3>
+
+  <p>
+    При удалении аккаунта продавца контактные, банковские и другие персональные
+    данные заявки продавца удаляются или обезличиваются.
+  </p>
+
+  <p>
+    Публичные документы и загруженные материалы, которые больше не нужны,
+    удаляются.
+  </p>
+
+  <p>
+    Отдельные принятые договорные документы и связанные с ними записи могут
+    сохраняться с ограниченным доступом, если их хранение необходимо для
+    юридических, договорных, бухгалтерских целей или разрешения споров.
+  </p>
+
+  <h3 className="font-bold">8. Защита данных</h3>
+
+  <p>
+    Appsosa применяет технические и организационные меры для защиты информации
+    от несанкционированного доступа, изменения, раскрытия или уничтожения.
+  </p>
+
+  <p>
+    Передача данных между приложением и сервером должна выполняться через
+    защищённые соединения.
+  </p>
+
+  <h3 className="font-bold">9. Права пользователя</h3>
+
+  <p>Пользователь может:</p>
+
+  <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+    <li>Изменить данные профиля;</li>
+    <li>Запросить информацию о своих данных;</li>
+    <li>Запросить исправление данных;</li>
+    <li>Удалить аккаунт;</li>
+    <li>Обратиться по вопросам обработки или удаления персональных данных.</li>
+  </ul>
+
+  <h3 className="font-bold">10. Изменения политики</h3>
+
+  <p>
+    Appsosa может периодически обновлять настоящую Политику конфиденциальности.
+  </p>
+
+  <p>
+    Актуальная версия публикуется на официальном сайте Appsosa.
+  </p>
+
+  <h3 className="font-bold">11. Контакты</h3>
+
+  <p>
+    По вопросам конфиденциальности и обработки данных:
+  </p>
+
+  <p>
+    <a
+      href="mailto:appsosa.am@gmail.com"
+      className="text-primary underline"
+    >
+      appsosa.am@gmail.com
+    </a>
+  </p>
+
+  <p>
+    <span className="font-semibold">Сервис:</span> Appsosa
+    <br />
+    <span className="font-semibold">Сайт:</span> appsosa.am
+  </p>
+</ScrollArea>
+)
+
+const policyAM = (
+  <ScrollArea className="h-[55dvh] rounded-md border p-4 font-normal">
+    <h3 className="font-bold">Appsosa-ի գաղտնիության քաղաքականություն</h3>
+
+    <p className="mb-4 text-sm text-muted-foreground">
+      Վերջին թարմացումը՝ 2026 թ. հոկտեմբերի 23-ին
+    </p>
+
+    <p className="mb-3">
+      Սույն Գաղտնիության քաղաքականությունը նկարագրում է, թե ինչ տվյալներ կարող
+      են մշակվել Appsosa ծառայության կողմից, ինչ նպատակներով են դրանք
+      օգտագործվում, ինչպես են պաշտպանվում, և ինչպես օգտատերը կարող է պահանջել
+      դրանց ջնջումը։
+    </p>
+
+    <p className="mb-4">
+      Օգտվելով Appsosa-ից՝ օգտատերը հաստատում է, որ ծանոթացել է սույն
+      Գաղտնիության քաղաքականությանը և հասկացել այն։
+    </p>
+
+    <h3 className="font-bold">
+      1. Տվյալներ, որոնք կարող ենք մշակել
+    </h3>
+
+    <p>
+      Կախված օգտագործվող գործառույթներից՝ Appsosa-ն կարող է մշակել տվյալների
+      հետևյալ կատեգորիաները.
+    </p>
+
+    <h4 className="font-bold">Հաշվի տվյալներ</h4>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Օգտատիրոջ անուն (username);</li>
+      <li>Էլեկտրոնային փոստի հասցե;</li>
+      <li>Լիազորման (մուտքի) համար անհրաժեշտ տվյալներ;</li>
+      <li>Ընտրված լեզու;</li>
+      <li>Տեղեկատվություն հաշվի տեսակի մասին։</li>
+    </ul>
+
+    <h4 className="font-bold">Կոնտակտային և առաքման տվյալներ</h4>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Հեռախոսահամար;</li>
+      <li>Առաքման հասցե;</li>
+      <li>Տան համար;</li>
+      <li>Հարկ;</li>
+      <li>Առաքման վերաբերյալ լրացուցիչ տեղեկություններ;</li>
+      <li>Առաքման ընտրված վայրի կոորդինատները։</li>
+    </ul>
+
+    <p>
+      Այս տվյալներն օգտագործվում են պատվերներ ձևակերպելու և կատարելու համար։
+    </p>
+
+    <h4 className="font-bold">Աշխարհագրական դիրք (Geolocation)</h4>
+
+    <p>
+      Եթե օգտատերը տալիս է համապատասխան թույլտվությունը, Appsosa-ն կարող է
+      օգտագործել սարքի գտնվելու վայրի տվյալները՝ մոտակա խանութները, առաջարկները,
+      քարտեզները և հեռավորության վրա հիմնված ծանուցումները ցուցադրելու համար։
+    </p>
+
+    <h4 className="font-bold">Պատկերներ</h4>
+
+    <p>Օգտատերերը կարող են վերբեռնել պրոֆիլի լուսանկար։</p>
+
+    <p>
+      Վաճառողները նույնպես կարող են վերբեռնել իրենց կազմակերպության կամ
+      ապրանքների պատկերները, ինչպես նաև վաճառողի գրանցման համար անհրաժեշտ
+      փաստաթղթերը։
+    </p>
+
+    <h4 className="font-bold">Պատվերներ և գնումներ</h4>
+
+    <p>
+      Appsosa-ն մշակում է պատվերի ձևակերպման և կատարման համար անհրաժեշտ
+      տեղեկատվությունը, այդ թվում՝
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Պատվիրված ապրանքները;</li>
+      <li>Քանակը;</li>
+      <li>Արժեքը;</li>
+      <li>Խանութը;</li>
+      <li>Պատվերի ամսաթիվը և կարգավիճակը;</li>
+      <li>Ստացման կամ առաքման եղանակը;</li>
+      <li>
+        Տեղեկատվություն, որն անհրաժեշտ է վաճառողին՝ ակտիվ պատվերը կատարելու
+        համար։
+      </li>
+    </ul>
+
+    <p>
+      Պատվերի կատարումից հետո որոշ տեղեկություններ կարող են պահպանվել
+      անանունացված ձևով՝ գործարքների պատմության և վիճակագրական նպատակներով։
+    </p>
+
+    <h4 className="font-bold">Կարծիքներ (Reviews)</h4>
+
+    <p>
+      Օգտատերերը կարող են գնահատականներ տալ և գրավոր մեկնաբանություններ թողնել։
+    </p>
+
+    <p>
+      Հաշիվը ջնջելիս տեքստային մեկնաբանությունները կարող են հեռացվել, մինչդեռ
+      թվային գնահատականները կարող են պահպանվել անանունացված ձևով՝
+      կազմակերպության վարկանիշը հաշվարկելու նպատակով։
+    </p>
+
+    <h4 className="font-bold">Վաճառողների տվյալներ</h4>
+
+    <p>Վաճառողի գրանցման ժամանակ Appsosa-ն կարող է մշակել՝</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Կազմակերպության վերաբերյալ տեղեկություններ;</li>
+      <li>Հասցե և կոնտակտային տվյալներ;</li>
+      <li>Կոնտակտային անձի տվյալներ;</li>
+      <li>Գրանցման կամ հարկային տվյալներ;</li>
+      <li>Բանկային ռեկվիզիտներ;</li>
+      <li>Վաճառողի ստուգման համար ներկայացված փաստաթղթեր;</li>
+      <li>
+        Գործակալական կամ այլ տեսակի պայմանագրի ընդունման (համաձայնության)
+        վերաբերյալ գրառումներ։
+      </li>
+    </ul>
+
+    <h4 className="font-bold">Ծանուցումներ</h4>
+
+    <p>
+      Հրում ծանուցումներ (push notifications) ուղարկելու համար ծառայությունը
+      կարող է պահպանել սարքի նույնացուցիչը կամ ծանուցման հատուկ նույնացուցիչ
+      (push token)։
+    </p>
+
+    <h4 className="font-bold">Տեխնիկական տվյալներ</h4>
+
+    <p>
+      Որոշակի գործառույթներից օգտվելիս կարող են մշակվել տեխնիկական տվյալներ,
+      օրինակ՝
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>IP հասցե;</li>
+      <li>User-Agent (օգտատիրոջ գործակալ);</li>
+      <li>Տեղեկատվություն ընդունված իրավական փաստաթղթի տարբերակի վերաբերյալ;</li>
+      <li>Փաստաթղթի ընդունման ամսաթիվը և եղանակը։</li>
+    </ul>
+
+    <p>
+      Հաշիվը ջնջելիս տեխնիկական նույնացուցիչները, որոնք այլևս պահպանման կարիք
+      չունեն, կա՛մ ջնջվում են, կա՛մ անանունացվում։
+    </p>
+
+    <h3 className="font-bold">2. Տվյալների օգտագործումը</h3>
+
+    <p>Appsosa-ն տվյալներն օգտագործում է հետևյալ նպատակներով՝</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Հաշիվների ստեղծում և կառավարում;</li>
+      <li>Օգտատերերի նույնականացում;</li>
+      <li>Պատվերների մշակում և կատարում;</li>
+      <li>Վաճառողներին ընթացիկ պատվերները կատարելու համար անհրաժեշտ տեղեկատվության տրամադրում;</li>
+      <li>Քարտեզների գործառույթների ապահովում և մոտակա առաջարկների որոնում;</li>
+      <li>Անհատականացված ծանուցումների ուղարկում;</li>
+      <li>«Ընտրյալներ» բաժնի կառավարում;</li>
+      <li>Գնումների պատմության ցուցադրում;</li>
+      <li>Վարկանիշների հաշվարկում;</li>
+      <li>Վաճառողների գրանցում և ստուգում (վերիֆիկացիա);</li>
+      <li>Օգտատերերի աջակցության տրամադրում;</li>
+      <li>Ծառայության անվտանգության ապահովում;</li>
+      <li>Չարաշահումների և խարդախության կանխարգելում;</li>
+      <li>Իրավական և պայմանագրային պարտավորությունների կատարում։</li>
+    </ul>
+
+    <h3 className="font-bold">3. Տվյալների փոխանցում</h3>
+
+    <p>
+      Appsosa-ն կարող է տվյալներ կիսել տեխնիկական ծառայություններ մատուցողների
+      հետ, սակայն միայն այնքանով, որքանով դա անհրաժեշտ է ծառայության
+      գործունեության համար։
+    </p>
+
+    <p>Օրինակ՝ երրորդ կողմի ծառայությունները կարող են օգտագործվել հետևյալ նպատակներով՝</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Հրում ծանուցումների (push notifications) ուղարկում;</li>
+      <li>Երրորդ կողմի նույնականացման համակարգերի միջոցով մուտքի հնարավորություն;</li>
+      <li>Սերվերային ենթակառուցվածքների և ֆայլերի հոսթինգ (պահպանում);</li>
+      <li>Քարտեզների և այլ տեխնիկական գործառույթների աշխատանքի ապահովում։</li>
+    </ul>
+
+    <p>
+      <span className="font-semibold">
+        Appsosa-ն չի վաճառում օգտատերերի անձնական տվյալները։
+      </span>
+    </p>
+
+    <p>
+      Վաճառողին տրամադրվում են գնորդի միայն այն տվյալները, որոնք անհրաժեշտ են
+      կոնկրետ ակտիվ պատվերը կատարելու համար։
+    </p>
+
+    <h3 className="font-bold">4. Տվյալների պահպանում</h3>
+
+    <p>
+      Անձնական տվյալները պահպանվում են միայն այնքան ժամանակ, որքան անհրաժեշտ է
+      Appsosa-ի գործառույթներն ապահովելու և սույն Քաղաքականությամբ նկարագրված
+      նպատակներին հասնելու համար։
+    </p>
+
+    <p>
+      Հաշիվը ջնջելուց հետո անձնական տվյալները ջնջվում կամ անանունացվում են՝
+      բացառությամբ այն տեղեկությունների, որոնք անհրաժեշտ է պահպանել օրինական
+      նպատակներով, օրինակ՝
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Կատարված գործարքների հաստատում;</li>
+      <li>Անվտանգության ապահովում և խարդախության կանխարգելում;</li>
+      <li>Հաշվապահական կամ այլ պարտադիր հաշվառում;</li>
+      <li>Վեճերի լուծում;</li>
+      <li>Իրավական փաստաթղթերի ընդունման հաստատում;</li>
+      <li>Պայմանագրային և այլ իրավական պարտավորությունների կատարում։</li>
+    </ul>
+
+    <p>
+      Նման տվյալների հասանելիությունը սահմանափակված է՝ կախված այն նպատակից,
+      որի համար դրանք պահվում են։
+    </p>
+
+    <h3 className="font-bold">5. Հաշվի ջնջում</h3>
+
+    <p>Հաշիվը կարելի է ջնջել անմիջապես հավելվածի ներսում՝</p>
+
+    <p>
+      <span className="font-semibold">
+        Պրոֆիլ → Ջնջել հաշիվը։
+      </span>
+    </p>
+
+    <p>
+      Օգտատերերը կարող են նաև նախաձեռնել հաշվի ջնջումը հավելվածից դուրս՝
+      հետևյալ էջի միջոցով․
+    </p>
+
+    <p>
+      <a
+        href="https://appsosa.am/delete-account"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-primary underline"
+      >
+        https://appsosa.am/delete-account
+      </a>
+    </p>
+
+    <p>
+      Եթե առկա են չկատարված պատվերներ, ապա հաշվի ջնջման գործընթացը հնարավոր
+      կլինի ավարտին հասցնել միայն այն բանից հետո, երբ այդ պատվերները կատարվեն
+      կամ չեղարկվեն։
+    </p>
+  </ScrollArea>
+)
+
+const policyEN = (
+  <ScrollArea className="h-[55dvh] rounded-md border p-4 font-normal">
+    <h3 className="font-bold">Appsosa Privacy Policy</h3>
+
+    <p className="mb-4 text-sm text-muted-foreground">
+      Last updated: October 23, 2026
+    </p>
+
+    <p className="mb-3">
+      This Privacy Policy describes what data may be processed by the Appsosa
+      service, the purposes for which it is used, how it is protected, and how
+      a user can request its deletion.
+    </p>
+
+    <p className="mb-4">
+      By using Appsosa, the user confirms that they have read and understood
+      this Privacy Policy.
+    </p>
+
+    <h3 className="font-bold">1. What Data We May Process</h3>
+
+    <p>
+      Depending on the features used, Appsosa may process the following
+      categories of data:
+    </p>
+
+    <h4 className="font-bold">Account Data</h4>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Username;</li>
+      <li>Email address;</li>
+      <li>Data required for authorization;</li>
+      <li>Selected language;</li>
+      <li>Account type information.</li>
+    </ul>
+
+    <h4 className="font-bold">Contact and Delivery Details</h4>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Phone number;</li>
+      <li>Delivery address;</li>
+      <li>House number;</li>
+      <li>Floor;</li>
+      <li>Additional delivery information;</li>
+      <li>Coordinates of the selected delivery location.</li>
+    </ul>
+
+    <p>This data is used for placing and fulfilling orders.</p>
+
+    <h4 className="font-bold">Geolocation</h4>
+
+    <p>
+      If the user grants the necessary permission, Appsosa may use the
+      device&apos;s location to display nearby stores, offers, maps, and
+      distance-based notifications.
+    </p>
+
+    <h4 className="font-bold">Images</h4>
+
+    <p>Users may upload a profile photo.</p>
+
+    <p>
+      Vendors may also upload images of their organization or products, as
+      well as documents required for vendor registration.
+    </p>
+
+    <h4 className="font-bold">Orders and Purchases</h4>
+
+    <p>
+      Appsosa processes information necessary for creating and fulfilling an
+      order, including:
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Items ordered;</li>
+      <li>Quantity;</li>
+      <li>Cost;</li>
+      <li>Store;</li>
+      <li>Date and status of the order;</li>
+      <li>Method of receipt or delivery;</li>
+      <li>Information required by the vendor to fulfill an active order.</li>
+    </ul>
+
+    <p>
+      Once an order is completed, some information may be retained in an
+      anonymized form for transaction history and statistical purposes.
+    </p>
+
+    <h4 className="font-bold">Reviews</h4>
+
+    <p>Users may provide ratings and written comments.</p>
+
+    <p>
+      When an account is deleted, text-based comments may be removed, while
+      numerical ratings may be retained in an anonymized form to calculate
+      an organization&apos;s rating.
+    </p>
+
+    <h4 className="font-bold">Seller Data</h4>
+
+    <p>When a seller registers, Appsosa may process:</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Information about the organization;</li>
+      <li>Address and contact details;</li>
+      <li>Contact person information;</li>
+      <li>Registration or tax-related information;</li>
+      <li>Bank account details;</li>
+      <li>Documents provided for seller verification;</li>
+      <li>Records of acceptance of an agency or other type of agreement.</li>
+    </ul>
+
+    <h4 className="font-bold">Notifications</h4>
+
+    <p>
+      To send push notifications, the service may store a device identifier
+      or a push token.
+    </p>
+
+    <h4 className="font-bold">Technical Data</h4>
+
+    <p>
+      When using certain features, technical data may be processed, such as:
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>IP address;</li>
+      <li>User-Agent;</li>
+      <li>Information regarding the version of a legal document accepted;</li>
+      <li>The date and method of document acceptance.</li>
+    </ul>
+
+    <p>
+      Upon account deletion, technical identifiers that no longer require
+      storage are either deleted or anonymized.
+    </p>
+
+    <h3 className="font-bold">2. How Data Is Used</h3>
+
+    <p>Appsosa uses data for:</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Creating and managing accounts;</li>
+      <li>User authentication;</li>
+      <li>Processing and fulfilling orders;</li>
+      <li>Providing sellers with the information necessary to fulfill current orders;</li>
+      <li>Map functionality and locating nearby offers;</li>
+      <li>Delivering personalized notifications;</li>
+      <li>Managing &quot;favorites&quot;;</li>
+      <li>Displaying purchase history;</li>
+      <li>Calculating ratings;</li>
+      <li>Registering and verifying sellers;</li>
+      <li>Providing user support;</li>
+      <li>Ensuring the security of the service;</li>
+      <li>Preventing abuse and fraud;</li>
+      <li>Fulfilling legal and contractual obligations.</li>
+    </ul>
+
+    <h3 className="font-bold">3. Data Transfer</h3>
+
+    <p>
+      Appsosa may share data with technical service providers, but only to
+      the extent necessary for the operation of the service.
+    </p>
+
+    <p>For example, third-party services may be used for:</p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Delivering push notifications;</li>
+      <li>Enabling logins via third-party authentication providers;</li>
+      <li>Hosting server infrastructure and files;</li>
+      <li>Ensuring the functionality of maps and other technical features.</li>
+    </ul>
+
+    <p>
+      <span className="font-semibold">
+        Appsosa does not sell users&apos; personal data.
+      </span>
+    </p>
+
+    <p>
+      Only the buyer&apos;s data necessary for fulfilling a specific active
+      order is shared with the seller.
+    </p>
+
+    <h3 className="font-bold">4. Data Retention</h3>
+
+    <p>
+      Personal data is retained only for as long as is necessary to provide
+      Appsosa&apos;s features and to achieve the purposes described in this
+      Policy.
+    </p>
+
+    <p>
+      Upon account deletion, personal data is either deleted or anonymized,
+      with the exception of information that must be retained for legitimate
+      purposes, such as:
+    </p>
+
+    <ul className="list-disc [&>li]:ms-6 [&>li]:mb-2">
+      <li>Confirming completed transactions;</li>
+      <li>Security and fraud prevention;</li>
+      <li>Accounting or other mandatory record-keeping;</li>
+      <li>Dispute resolution;</li>
+      <li>Confirming the acceptance of legal documents;</li>
+      <li>Fulfilling contractual and other legal obligations.</li>
+    </ul>
+
+    <p>
+      Access to such data is restricted in accordance with the purpose for
+      which it is held.
+    </p>
+
+    <h3 className="font-bold">5. Account Deletion</h3>
+
+    <p>An account can be deleted directly within the application:</p>
+
+    <p>
+      <span className="font-semibold">
+        Profile → Delete Account.
+      </span>
+    </p>
+
+    <p>
+      Users may also initiate account deletion outside of the application
+      via the following page:
+    </p>
+
+    <p>
+      <a
+        href="https://appsosa.am/delete-account"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-primary underline"
+      >
+        https://appsosa.am/delete-account
+      </a>
+    </p>
+
+    <p>
+      If there are any pending orders, the deletion process can be completed
+      once those orders have been fulfilled or canceled.
+    </p>
+  </ScrollArea>
+)
+
 export const menuLang:MenuLangType={
   "arm":{
     "WhanWeDo":{
@@ -2433,6 +3288,12 @@ export const menuLang:MenuLangType={
         textTakeout:(MerchantTermsConditionsHY),
         textDeals:(MerchantTermsHY)
       },
+    "policy":{
+        menuItemTakeout:"Գաղտնիության քաղաքականություն",
+        menuItemDeals:"Գաղտնիության քաղաքականություն",
+        textTakeout:(policyAM),
+        textDeals:(policyAM)
+      }
 
   },
   "eng":{
@@ -2502,6 +3363,12 @@ export const menuLang:MenuLangType={
         textTakeout:(MerchantTermsConditionsEN),
         textDeals:(MerchantTermsEN)
       },
+    "policy":{
+        menuItemTakeout:"Privacy Policy",
+        menuItemDeals:"Privacy Policy",
+        textTakeout:(policyEN),
+        textDeals:(policyEN)
+      }
   },
   "ru":{
     "WhanWeDo":{
@@ -2570,6 +3437,12 @@ export const menuLang:MenuLangType={
         textTakeout:(MerchantTermsConditionsRU),
         textDeals:(MerchantTermsRU)
       },
+    "policy":{
+        menuItemTakeout:"Политика конфиденциальности",
+        menuItemDeals:"Политика конфиденциальности",
+        textTakeout:(policyRU),
+        textDeals:(policyRU)
+      }
   },
 }
 
@@ -2716,7 +3589,7 @@ export default function Page() {
   
         <ul className="row-span-3 xl:text-xl 2xl:text-3xl font-bold text-[#736942]/41
         [&>li>button:hover]:text-[#736942] [&>li>button]:transition [&>li>button]:duration-300
-        space-y-3 mt-4 mb-15 me-5">
+        space-y-3 mt-4 mb-15 me-5 [&>li>button]:w-full">
           <li><button className={`${menu=="SideA"&&"text-[#736942]"}`} 
                 onClick={()=>setMenu("SideA")}
                 >{model === "deals"?t["SideA"].menuItemDeals??t["SideA"].menuItemTakeout:t["SideA"].menuItemTakeout}
@@ -2724,6 +3597,10 @@ export default function Page() {
           <li><button className={`${menu=="SideB"&&"text-[#736942]"}`} 
                 onClick={()=>setMenu("SideB")}
                 >{model === "deals"?t["SideB"].menuItemDeals??t["SideB"].menuItemTakeout:t["SideB"].menuItemTakeout}
+                </button></li>
+          <li><button className={`${menu=="policy"&&"text-[#736942]"}`} 
+                onClick={()=>setMenu("policy")}
+                >{model === "deals"?t["policy"].menuItemDeals??t["policy"].menuItemTakeout:t["policy"].menuItemTakeout}
                 </button></li>
         </ul>
         
